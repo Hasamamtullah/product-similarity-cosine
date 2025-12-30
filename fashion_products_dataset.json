@@ -1,0 +1,481 @@
+[
+  {
+    "title": "Classic Cotton T-Shirt",
+    "brand": "Roadster",
+    "category": "T-shirt",
+    "description": "Soft cotton round-neck t-shirt ideal for everyday wear.",
+    "price": 799,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-c66pjjkVyADg3L4h0S3q9NvQLoKbJoRJXQ&s"]
+  },
+  {
+    "title": "Striped Casual T-Shirt",
+    "brand": "H&M",
+    "category": "T-shirt",
+    "description": "Stylish striped t-shirt with breathable cotton fabric.",
+    "price": 999,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6_ki4LVeO4tONGxcMZUwtonRZFSSY2DdaJQ&s"]
+  },
+  {
+    "title": "Graphic Print Tee",
+    "brand": "Levi's",
+    "category": "T-shirt",
+    "description": "Trendy graphic print t-shirt with soft texture and regular fit.",
+    "price": 899,
+    "rating": 4.2,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVsWOGyOQhW6HbrQv8dYJbnDMbkTyaHZb9HQ&s"]
+  },
+  {
+    "title": "Plain White T-Shirt",
+    "brand": "Zara",
+    "category": "T-shirt",
+    "description": "Classic plain white t-shirt that pairs with any outfit.",
+    "price": 699,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRsXJA-hXYaO7eEWHVDFbVi3tI4jcDEsKcA&s"]
+  },
+  {
+    "title": "Oversized Black T-Shirt",
+    "brand": "Bewakoof",
+    "category": "T-shirt",
+    "description": "Trendy oversized black tee made from 100% cotton.",
+    "price": 1099,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk1w0smuTWcJBwFWPYUGjnBMe0ZKPQtjvidg&s"]
+  },
+  {
+    "title": "Floral Summer Dress",
+    "brand": "H&M",
+    "category": "Dress",
+    "description": "Lightweight floral print summer dress perfect for outings.",
+    "price": 1399,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxlo93CO3thUsCTEBDz7FsonVf7ORk-sY01w&s"]
+  },
+  {
+    "title": "Evening Party Dress",
+    "brand": "Forever 21",
+    "category": "Dress",
+    "description": "Elegant evening dress with a stylish waistline and flare.",
+    "price": 1999,
+    "rating": 4.7,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4PGmY24uYm0Mc_lf3pxSRaUDJVCJsYRKUJg&s"]
+  },
+  {
+    "title": "Cotton Maxi Dress",
+    "brand": "Zara",
+    "category": "Dress",
+    "description": "Comfortable maxi dress with breathable fabric and soft texture.",
+    "price": 1599,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC-TE-F1CMR1lPn35MQNxNORJCNwyc_lWhvg&s"]
+  },
+  {
+    "title": "Printed Wrap Dress",
+    "brand": "Only",
+    "category": "Dress",
+    "description": "Stylish wrap dress with floral print and belt tie.",
+    "price": 1799,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNLqr1efoNi_a_JdJLP_xmpcIH1dKy_enQ1w&s"]
+  },
+  {
+    "title": "Slim Fit Jeans",
+    "brand": "Levi's",
+    "category": "Pants",
+    "description": "Comfortable slim-fit jeans made from durable denim.",
+    "price": 2199,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxGtsV0T6Hy77JEuUsrs1viuPgQgjrrp1_3w&s"]
+  },
+  {
+    "title": "Casual Chinos",
+    "brand": "H&M",
+    "category": "Pants",
+    "description": "Lightweight chinos suitable for work and casual wear.",
+    "price": 1799,
+    "rating": 4.2,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb84O_5DmaiIMhQle58KVqROW_4TCwsqsXvw&s"]
+  },
+  {
+    "title": "Jogger Pants",
+    "brand": "Roadster",
+    "category": "Pants",
+    "description": "Comfortable joggers with elastic waistband for relaxed fit.",
+    "price": 1499,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA6NFkfbT7-njIYjpFqBqpvtPnbyqfcpO_pw&s"]
+  },
+  {
+    "title": "High Waist Jeans",
+    "brand": "Zara",
+    "category": "Pants",
+    "description": "Trendy high-waisted jeans with perfect stretch and comfort.",
+    "price": 1999,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWUnffB-yrzaX9nrErqLx1co3P0L8XoCTYgg&s"]
+  },
+  {
+    "title": "Formal Trousers",
+    "brand": "Allen Solly",
+    "category": "Pants",
+    "description": "Classic formal trousers with a clean and elegant fit.",
+    "price": 2499,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCwr8YpdDjXJxTimcA1jpaz3aMc071npB5xQ&s"]
+  },
+  {
+    "title": "Leather Handbag",
+    "brand": "Caprese",
+    "category": "Bag",
+    "description": "Stylish leather handbag with multiple compartments.",
+    "price": 2599,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSAg3DaQtHsYwHE2GqXE6jUwaot2KZeNNkXw&s"]
+  },
+  {
+    "title": "Casual Tote Bag",
+    "brand": "H&M",
+    "category": "Bag",
+    "description": "Large tote bag perfect for shopping or casual outings.",
+    "price": 1499,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCYvkq_D70bEnNitL0ve8Rfm8r44ETLo9hw&s"]
+  },
+  {
+    "title": "Mini Sling Bag",
+    "brand": "Lavie",
+    "category": "Bag",
+    "description": "Compact sling bag ideal for carrying essentials in style.",
+    "price": 1199,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGc3jPKrOttUBkzsYlqJxS-4JM97znyURMyQ&s"]
+  },
+  {
+    "title": "Backpack",
+    "brand": "Wildcraft",
+    "category": "Bag",
+    "description": "Durable backpack suitable for college and daily use.",
+    "price": 1899,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVFHipBGF9bvQwUCQIcjk-m6Sygi0yx7DvtQ&s"]
+  },
+  {
+    "title": "Formal Leather Shoes",
+    "brand": "Bata",
+    "category": "Shoes",
+    "description": "Elegant leather shoes perfect for office wear.",
+    "price": 2599,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8kmG5z8V468FPdn8u0SctDsEMvwYg5sCdJQ&s"]
+  },
+  {
+    "title": "White Sneakers",
+    "brand": "Nike",
+    "category": "Shoes",
+    "description": "Trendy white sneakers with cushioned soles for comfort.",
+    "price": 2999,
+    "rating": 4.8,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR30DQFqfp3DeC-r94T8Jmq3NybzhwP-7yOg&s"]
+  },
+  {
+    "title": "Running Shoes",
+    "brand": "Adidas",
+    "category": "Shoes",
+    "description": "Lightweight running shoes for everyday workouts.",
+    "price": 2799,
+    "rating": 4.7,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlEnxiDyur4R2nGTvM7D7ihWzVMXIKCjKxgA&s"]
+  },
+  {
+    "title": "Brown Leather Watch",
+    "brand": "Fossil",
+    "category": "Watch",
+    "description": "Elegant wristwatch with brown leather strap and classic dial.",
+    "price": 2399,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw55rGqbpi4uyoGvrL_fGl6gvGtC5MlHBrBw&s"]
+  },
+  {
+    "title": "Digital Sports Watch",
+    "brand": "Casio",
+    "category": "Watch",
+    "description": "Water-resistant digital sports watch with LED display.",
+    "price": 1999,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEhshQ0HEQyNqFdCk6KfxpeCr7cJR7fePaw&s"]
+  },
+  {
+    "title": "Silver Chain Watch",
+    "brand": "Titan",
+    "category": "Watch",
+    "description": "Stylish analog watch with metallic finish for formal looks.",
+    "price": 2799,
+    "rating": 4.7,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgxvmS8RoJ_Yo-LGQ7esrBOpVPCQe5BTBUHg&s"]
+  },
+  {
+    "title": "Hooded Denim Jacket",
+    "brand": "Levi's",
+    "category": "Jacket",
+    "description": "Trendy hooded denim jacket with button closure.",
+    "price": 2499,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS9lLK6tV3oucu7plSIFLvERdKwT2ES5JVXw&s"]
+  },
+  {
+    "title": "Bomber Jacket",
+    "brand": "H&M",
+    "category": "Jacket",
+    "description": "Lightweight bomber jacket perfect for cool weather.",
+    "price": 2299,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0qpBYZ5Doacphkj4lyvZjeS06sRI5itjfOg&s"]
+  },
+  {
+    "title": "Leather Biker Jacket",
+    "brand": "Zara",
+    "category": "Jacket",
+    "description": "Stylish biker jacket with zipper design and premium leather finish.",
+    "price": 2999,
+    "rating": 4.8,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuPVZM-GCBgMpz90zcHZAqZJL5smpDoBAbQA&s"]
+  },
+  {
+    "title": "Puffer Jacket",
+    "brand": "Roadster",
+    "category": "Jacket",
+    "description": "Warm puffer jacket with zip closure and side pockets.",
+    "price": 2699,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAScUTIOOUYbYdaF9-HcrwegAtXo6erU3fpw&s"]
+  },
+  {
+    "title": "Gray Cotton Hoodie",
+    "brand": "H&M",
+    "category": "Hoodie",
+    "description": "Comfortable gray hoodie with front pocket and soft cotton fabric.",
+    "price": 1399,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeVrr4FA2ZRS23WOvnyMWAVzk-hSw9CLFHMQ&s"]
+  },
+  {
+    "title": "Black Pullover Hoodie",
+    "brand": "Zara",
+    "category": "Hoodie",
+    "description": "Stylish black pullover hoodie with adjustable drawstrings.",
+    "price": 1599,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf1UPOeoHj3On19ixDviychwdSyRvqAhh_YQ&s"]
+  },
+  {
+    "title": "Navy Blue Zip Hoodie",
+    "brand": "Roadster",
+    "category": "Hoodie",
+    "description": "Full-zip navy hoodie perfect for casual and outdoor wear.",
+    "price": 1499,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4DSNFjOlsMA-QjPXZrRWeST98N3FRryJ1HQ&s"]
+  },
+  {
+    "title": "Red Sweatshirt",
+    "brand": "H&M",
+    "category": "Sweatshirt",
+    "description": "Cozy red sweatshirt made with soft fleece for everyday comfort.",
+    "price": 1299,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcm133RuGT1w0ONEIq0w1-D9J_3GPJjeyncA&s"]
+  },
+  {
+    "title": "Gray Crew Neck Sweatshirt",
+    "brand": "Roadster",
+    "category": "Sweatshirt",
+    "description": "Minimalist gray crew neck sweatshirt for casual wear.",
+    "price": 1199,
+    "rating": 4.2,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRY16Fgd7vAbEFuaBYDx-Xo9EF6WUMZoLi7Q&s"]
+  },
+  {
+    "title": "Floral Kurti",
+    "brand": "Biba",
+    "category": "Ethnic Wear",
+    "description": "Lightweight floral printed kurti suitable for casual occasions.",
+    "price": 1599,
+    "rating": 4.5,
+    "images": ["https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/c/c/cc62d48VC0277_1.jpg?tr=w-512"]
+  },
+  {
+    "title": "Cotton Embroidered Kurti",
+    "brand": "FabIndia",
+    "category": "Ethnic Wear",
+    "description": "Elegant cotton kurti with embroidered detailing for festive wear.",
+    "price": 1799,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScX9jkbbBQ01l1h8FqTUqleuS267sxmd0Tqw&s"]
+  },
+  {
+    "title": "Denim Skirt",
+    "brand": "H&M",
+    "category": "Skirt",
+    "description": "Trendy denim mini skirt perfect for casual outings.",
+    "price": 1299,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtvIECh9Y8krBPDJiKlZPAOggnqktsKZtyrA&s"]
+  },
+  {
+    "title": "Pleated Midi Skirt",
+    "brand": "Zara",
+    "category": "Skirt",
+    "description": "Flowy pleated midi skirt ideal for casual and office wear.",
+    "price": 1499,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR19hRThTn0tjI0pivPGKjztInZZi6NYYHpyg&s"]
+  },
+  {
+    "title": "Sunglasses Aviator Style",
+    "brand": "Ray-Ban",
+    "category": "Accessories",
+    "description": "Classic aviator sunglasses with UV protection for sunny days.",
+    "price": 2399,
+    "rating": 4.7,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV6wWfAylfo8mZ0808RQKolbzscEP9N3ADew&s"]
+  },
+  {
+    "title": "Round Frame Sunglasses",
+    "brand": "Fossil",
+    "category": "Accessories",
+    "description": "Round frame sunglasses with stylish metallic rim.",
+    "price": 1999,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2SBw7Vub9Ypih_fKak-TxtHaqfAOKNAckaA&s"]
+  },
+  {
+    "title": "Leather Sandals",
+    "brand": "Bata",
+    "category": "Footwear",
+    "description": "Comfortable brown leather sandals for casual wear.",
+    "price": 1499,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtcUm9vrA_dL72VdGJpCkY8sIIouS7s2YNmQ&s"]
+  },
+  {
+    "title": "Casual Loafers",
+    "brand": "H&M",
+    "category": "Footwear",
+    "description": "Stylish loafers suitable for semi-formal and casual outings.",
+    "price": 1799,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPox1zZ2_xjtogzJXrG01q5G5eM61slIefYQ&s"]
+  },
+  {
+    "title": "Brown Boots",
+    "brand": "Zara",
+    "category": "Footwear",
+    "description": "Durable brown ankle boots perfect for winter season.",
+    "price": 2499,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH0PJTbQvTifgY4gdiw02ze-B1b0SwyzzRGQ&s"]
+  },
+  {
+    "title": "Woolen Scarf",
+    "brand": "Forever 21",
+    "category": "Accessories",
+    "description": "Warm woolen scarf with stylish checkered pattern.",
+    "price": 899,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIupaKSvBQvGAqNphvp-RPi93TwxgwC4nYHQ&s"]
+  },
+  {
+    "title": "Leather Belt",
+    "brand": "Allen Solly",
+    "category": "Accessories",
+    "description": "Premium leather belt with classic buckle design.",
+    "price": 1299,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKlpcazZbW1hRLUSl2es8_ld-QasO_ujY_6w&s"]
+  },
+  {
+    "title": "Cotton Hoodie with Zipper",
+    "brand": "Roadster",
+    "category": "Hoodie",
+    "description": "Comfortable hoodie with front zipper and kangaroo pocket.",
+    "price": 1499,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVClYpwYxxF_qLR1hQIZtKRmJ_9E4ANrfu-w&s"]
+  },
+  {
+    "title": "Printed Kurti",
+    "brand": "Biba",
+    "category": "Ethnic Wear",
+    "description": "Beautiful printed kurti suitable for casual and festive wear.",
+    "price": 1599,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScvQ3qiSVd35_83rxfQzQm8vlmjpfophMx5w&s4"]
+  },
+  {
+    "title": "Maxi Skirt with Floral Print",
+    "brand": "Forever New",
+    "category": "Skirt",
+    "description": "Flowy maxi skirt with vibrant floral print for summer.",
+    "price": 1799,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTic12XIaCHMMYTDYx4OohgrWhi8MVFC3ueQ&s"]
+  },
+  {
+    "title": "Knitted Sweater",
+    "brand": "Zara",
+    "category": "Sweatshirt",
+    "description": "Cozy knitted sweater for casual winter wear.",
+    "price": 1399,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI86vlZhI5xUm7oHUVeAZlCoXre0mxz7EdJg&s"]
+  },
+  {
+    "title": "Ethnic Saree",
+    "brand": "FabIndia",
+    "category": "Ethnic Wear",
+    "description": "Elegant cotton saree with subtle embroidery and vibrant colors.",
+    "price": 2399,
+    "rating": 4.7,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmen3PWwDaOMw7FdpUEaPhq7-TcAzy4uOLeA&s"]
+  },
+  {
+    "title": "Denim Jacket Hoodie Combo",
+    "brand": "Levi's",
+    "category": "Jacket",
+    "description": "Trendy denim jacket with hoodie layering for style and comfort.",
+    "price": 2699,
+    "rating": 4.6,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMmRVC5H151gbtDQcmk2wfKoL1fW5bOl2rbA&s"]
+  },
+  {
+    "title": "Plaid Shirt Dress",
+    "brand": "H&M",
+    "category": "Dress",
+    "description": "Casual plaid shirt dress with button-up front for everyday style.",
+    "price": 1599,
+    "rating": 4.5,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGvcIWVDdgKPkSyeBQkyIi1l-zFOGlLOamg&s"]
+  },
+  {
+    "title": "Leather Sandal Flats",
+    "brand": "Bata",
+    "category": "Footwear",
+    "description": "Comfortable leather flats for casual wear with cushioned sole.",
+    "price": 1299,
+    "rating": 4.4,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRecnda-c-nqv7bl97L3pOFtddkRgXO7E4A8w&s"]
+  },
+  {
+    "title": "Woolen Cap",
+    "brand": "Roadster",
+    "category": "Accessories",
+    "description": "Warm woolen cap ideal for winter outings.",
+    "price": 699,
+    "rating": 4.3,
+    "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZNeQI-2QZ_mWHZnYnm4_yGJYKTpOXL9CxFQ&s"]
+  }
+
+
+]
